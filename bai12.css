@@ -1,0 +1,25 @@
+table{
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 100%;
+    text-align: center;
+    background-color: lightgreen;
+}
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+
+}
+th{
+ 
+    color: blanchedalmond;
+}
+.ketqua{
+    color: red;
+}
+
+button:active{
+    background-color: blue;
+}
+
+

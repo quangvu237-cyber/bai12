@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký</title>
+    <link rel="stylesheet" href="bai12.css">
+</head>
+<body>
+    <table border="1" cellpadding="10" cellspacing="0">
+        <tr>
+            <th colspan="2" style="text-align: center;">Đăng ký tham gia dự đoán</th>
+        </tr>
+        <tr>
+            <td>Họ và tên</td>
+            <td><input type="text" name="hoten"></td>
+        </tr>
+        <tr>
+            <td>Địa chỉ</td>
+            <td><input type="text" name="diachi"></td>
+        </tr>
+        <tr>
+            <td>Số điện thoại</td>
+            <td><input type="text" name="sdt"></td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td><input type="text" name="email"></td>
+        </tr>
+        <tr>
+            <td>Giới tính</td>
+            <td>
+                <input type="radio" name="gt" value="nam"> Nam
+                <input type="radio" name="gt" value="nữ"> Nữ
+            </td>
+        </tr>
+        <tr>
+            <td>Chọn sản phẩm tham gia</td>
+            <td>
+                <select name="sp" id="sp">
+                    <option value="kemdangrang">Kem đánh răng</option>
+                    <option value="botgiat">Bột giặt</option>
+                    <option value="nuocxa">Nước xả</option>
+                    <option value="daugoi">Dầu gội</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Số người tham gia dự đoán</td>
+            <td><input type="number" name="songuoi"></td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align:center;">
+                <input type="button" onclick="vu()" value="Đăng ký">
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" id="ketqua" style="text-align:center;"></td>
+        </tr>
+    </table>
+
+<script src="bai12.js"></script>
+</body>
+</html>
